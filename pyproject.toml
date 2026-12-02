@@ -90,19 +90,19 @@ lint.select = [
     "W",   # flake8
 ]
 lint.ignore = [
-    "assert",                                    # assert
-    "exec-builtin",                              # exec-builtin
-    "if-else-block-instead-of-if-exp",           # use-ternary-operator
-    "import-outside-top-level",                  # import-outside-top-level
-    "magic-value-comparison",                    # magic-value-comparison
-    "module-import-not-at-top-of-file",          # module-import-not-at-top-of-file
-    "quoted-annotation",                         # quoted-annotation
-    "single-line-implicit-string-concatenation", # single-line-implicit-string-concatenation
-    "suspicious-pickle-import",                  # suspicious-pickle-import
-    "suspicious-pickle-usage",                   # suspicious-pickle-usage
-    "too-many-arguments",                        # too-many-arguments
-    "too-many-locals",                           # too-many-locals
-    "too-many-statements",                       # too-many-statements
+    "assert",
+    "exec-builtin",
+    "if-else-block-instead-of-if-exp",
+    "import-outside-top-level",
+    "magic-value-comparison",
+    "module-import-not-at-top-of-file",
+    "quoted-annotation",
+    "single-line-implicit-string-concatenation",
+    "suspicious-pickle-import",
+    "suspicious-pickle-usage",
+    "too-many-arguments",
+    "too-many-locals",
+    "too-many-statements",
 ]
 lint.flake8-pytest-style.mark-parentheses = false
 lint.flake8-quotes.docstring-quotes = "double"
@@ -114,6 +114,15 @@ lint.isort.known-first-party = [
 lint.isort.required-imports = [
     "from __future__ import annotations",
 ]
+
+[tool.ty]
+rules.blanket-ignore-comment = "warn"
+rules.disjoint-cast = "warn"
+rules.dynamic-function-decorator-return = "error"
+rules.missing-override-decorator = "error"
+rules.missing-type-argument = "error"
+rules.truthiness-test-of-none-union = "error"
+rules.undefined-reveal = "ignore"
 
 [tool.pytest]
 ini_options.testpaths = "tests"

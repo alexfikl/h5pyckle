@@ -9,6 +9,7 @@ from dataclasses import dataclass
 from typing import Any
 
 import numpy as np
+from typing_extensions import override
 
 filename = pathlib.Path("pickled_nested.h5")
 
@@ -67,6 +68,7 @@ class CustomClass:  # ruff:ignore[eq-without-hash]
     name: str
     values: np.ndarray
 
+    @override
     def __eq__(self, other: Any) -> bool:
         return self.name == other.name and bool(
             np.array_equal(self.values, other.values)
@@ -111,6 +113,7 @@ class DecoratedCustomClass:  # ruff:ignore[eq-without-hash]
     name: str
     values: np.ndarray
 
+    @override
     def __eq__(self, other: Any) -> bool:
         return self.name == other.name and bool(
             np.array_equal(self.values, other.values)
