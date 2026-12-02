@@ -21,7 +21,7 @@ constantdict==2025.3
     #   loopy
     #   namedisl
     #   pymbolic
-exceptiongroup==1.3.1 ; python_full_version < '3.11'
+exceptiongroup==1.3.2 ; python_full_version < '3.11'
     # via pytest
 genpy @ git+https://github.com/inducer/genpy.git@8f22407d6ba6c455df633ad88b7524c20c747c96#egg=genpy
     # via
@@ -35,7 +35,7 @@ islpy==2026.2.2
     # via
     #   loopy
     #   namedisl
-loopy @ git+https://github.com/inducer/loopy.git@476a6e1a6e3dd27a6cbaac467439de25638050e2#egg=loopy
+loopy @ git+https://github.com/inducer/loopy.git@e12ce59c9624040986862de7f1d65fe7464fc508#egg=loopy
     # via
     #   -r .ci/requirements-meshmode.in
     #   meshmode
@@ -73,7 +73,7 @@ numpy==2.4.6 ; python_full_version == '3.11.*'
     #   meshmode
     #   modepy
     #   recursivenodes
-numpy==2.5.4 ; python_full_version >= '3.12'
+numpy==2.5.5 ; python_full_version >= '3.12'
     # via
     #   arraycontext
     #   cgen
@@ -84,7 +84,7 @@ numpy==2.5.4 ; python_full_version >= '3.12'
     #   meshmode
     #   modepy
     #   recursivenodes
-packaging==26.3
+packaging==26.4
     # via
     #   gmsh-interop
     #   pytest
@@ -92,7 +92,7 @@ platformdirs==4.12.4 ; python_full_version < '3.11'
     # via
     #   codepy
     #   pytools
-platformdirs==4.14.5 ; python_full_version >= '3.11'
+platformdirs==4.14.9 ; python_full_version >= '3.11'
     # via
     #   codepy
     #   pytools
