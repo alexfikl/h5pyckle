@@ -91,8 +91,8 @@ lint.select = [
 ]
 lint.ignore = [
     "assert",
-    "exec-builtin",
-    "if-else-block-instead-of-if-exp",
+    "exec",
+    "if-else-assignment-to-same-variable",
     "import-outside-top-level",
     "magic-value-comparison",
     "module-import-not-at-top-of-file",
@@ -100,8 +100,8 @@ lint.ignore = [
     "single-line-implicit-string-concatenation",
     "suspicious-pickle-import",
     "suspicious-pickle-usage",
-    "too-many-arguments",
     "too-many-locals",
+    "too-many-parameters",
     "too-many-statements",
 ]
 lint.flake8-pytest-style.mark-parentheses = false
