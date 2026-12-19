@@ -41,13 +41,13 @@ pytest==9.2.0
     #   pytest-github-actions-annotate-failures
 pytest-github-actions-annotate-failures==0.4.3
     # via h5pyckle (pyproject.toml:test)
-ruff==0.17.7
+ruff==0.17.8
     # via h5pyckle (pyproject.toml:test)
 sympy==1.14.0
     # via unyt
 tomli==2.5.0 ; python_full_version < '3.11'
     # via pytest
-ty==1.4.0
+ty==1.5.0
     # via h5pyckle (pyproject.toml:test)
 typing-extensions==4.16.0
     # via
